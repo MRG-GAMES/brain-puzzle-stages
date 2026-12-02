@@ -1,0 +1,20 @@
+#!/bin/sh
+# ينشر ملفات المراحل نفسها المرفوعة على GitHub Pages إلى Cloudflare (الخادم الاحتياطي):
+# https://brain-puzzle-stages.mrggames9097.workers.dev/
+set -e
+cd "$(dirname "$0")"
+rm -rf .deploy && mkdir .deploy
+for platform in Android iOS; do
+  [ -d "$platform" ] && cp -R "$platform" .deploy/
+done
+cat > .deploy/_headers <<'H'
+/*.hash
+  Cache-Control: no-cache
+/*.bin
+  Cache-Control: no-cache
+/*.json
+  Cache-Control: no-cache
+/*.bundle
+  Cache-Control: public, max-age=31536000, immutable
+H
+cf deploy .deploy

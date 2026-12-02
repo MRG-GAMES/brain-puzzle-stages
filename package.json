@@ -1,0 +1,7 @@
+{
+  "name": "brain-puzzle-stages",
+  "private": true,
+  "scripts": {
+    "deploy": "sh deploy-cloudflare.sh"
+  }
+}
