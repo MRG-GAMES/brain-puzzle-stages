@@ -17,4 +17,4 @@ cat > .deploy/_headers <<'H'
 /*.bundle
   Cache-Control: public, max-age=31536000, immutable
 H
-cf deploy .deploy
+cf deploy .deploy "$@"
