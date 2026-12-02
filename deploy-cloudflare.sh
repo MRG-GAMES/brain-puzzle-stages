@@ -1,5 +1,5 @@
 #!/bin/sh
-# ينشر ملفات المراحل نفسها المرفوعة على GitHub Pages إلى Cloudflare (الخادم الاحتياطي):
+# ينشر ملفات المراحل إلى Cloudflare (الخادم الأساسي؛ GitHub Pages احتياطي بالملفات نفسها):
 # https://brain-puzzle-stages.mrggames9097.workers.dev/
 set -e
 cd "$(dirname "$0")"

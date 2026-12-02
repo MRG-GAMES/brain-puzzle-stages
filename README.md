@@ -2,8 +2,8 @@
 
 Built Addressables content (stage bundles + catalog), served from two hosts with the same files:
 
-- Primary: GitHub Pages — https://mrg-games.github.io/brain-puzzle-stages/
-- Backup: Cloudflare Workers static assets — https://brain-puzzle-stages.mrggames9097.workers.dev/
+- Primary: Cloudflare Workers static assets — https://brain-puzzle-stages.mrggames9097.workers.dev/ (much faster on players' mobile networks)
+- Backup: GitHub Pages — https://mrg-games.github.io/brain-puzzle-stages/
 
 The game loads from the primary host and switches to the backup automatically if the primary is unreachable.
 
