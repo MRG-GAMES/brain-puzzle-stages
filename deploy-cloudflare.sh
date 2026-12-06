@@ -7,6 +7,8 @@ rm -rf .deploy && mkdir .deploy
 for platform in Android iOS; do
   [ -d "$platform" ] && cp -R "$platform" .deploy/
 done
+# إعدادات اللعبة (آخر إصدار والتحديث الإجباري) تُنشر مع المراحل
+[ -f game-config.json ] && cp game-config.json .deploy/
 cat > .deploy/_headers <<'H'
 /*.hash
   Cache-Control: no-cache
